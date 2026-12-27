@@ -1,6 +1,6 @@
 # SwarmBots media
 
-Selected simulations for the [SwarmBots project website](https://brn-dev.github.io/swarmbots/). The website build checks out a specific revision of this repository and publishes `demos/` as `media/`. The training package contains none of these assets.
+Selected simulations for the [SwarmBots project website](https://swarmbots.dev/). The website build checks out a specific revision of this repository and publishes `demos/` as `media/`. The training package contains none of these assets.
 
 The videos show individual episodes. For success rates across held-out starting assemblies, see [Table 5.2 of the thesis](https://dominikbaron.eu/thesis/MSc%20Thesis.pdf#page=64). The recordings alone do not identify the training seed.
 
